@@ -1,4 +1,4 @@
-# ComfyUI-YCNodes · 接线图册
+# YCNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `YC Super Selector`　·　菜单 `YCNode/LoRA`
 
-```mermaid
-flowchart LR
-    N["LoRA Selector (YC)"]
-    A["mode · COMBO<br/>index · INT"] -->|必填| N
-    B["cascade_input · *<br/>input0 · *<br/>input1 · *<br/>input2 · *<br/>另有 7 项"] -->|可选| N
-    N -->|输出| Z["selected_lora · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LoRA Selector (YC) · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -56,15 +46,7 @@ flowchart LR
 
 工作流标识 `DynamicThreshold`　·　菜单 `YCNode/Logic`
 
-```mermaid
-flowchart LR
-    N["Dynamic Threshold"]
-    A["input_value · INT"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Dynamic Threshold · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -77,15 +59,7 @@ flowchart LR
 
 工作流标识 `YC Extract Number`　·　菜单 `YCNode/Logic`
 
-```mermaid
-flowchart LR
-    N["Extract Number (YC)"]
-    A["text · STRING<br/>default_value · INT"] -->|必填| N
-    N -->|输出| Z["number · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Extract Number (YC) · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -99,17 +73,7 @@ flowchart LR
 
 工作流标识 `YC Mask Condition Switch`　·　菜单 `YCNode/Logic`
 
-```mermaid
-flowchart LR
-    N["Mask Condition Switch (YC)"]
-    A["input_text · STRING<br/>preset_text · STRING<br/>case_sensitive · BOOLEAN"] -->|必填| N
-    B["mask_a · MASK<br/>mask_b · MASK"] -->|可选| N
-    N -->|输出| Z["mask · MASK<br/>is_matched · BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask Condition Switch (YC) · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -127,15 +91,7 @@ flowchart LR
 
 工作流标识 `YC Seed List`　·　菜单 `YCNode/Logic`
 
-```mermaid
-flowchart LR
-    N["Seed List (YC)"]
-    A["min_num · INT<br/>max_num · INT<br/>method · COMBO<br/>total · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["seed · INT<br/>total · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Seed List (YC) · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -153,17 +109,7 @@ flowchart LR
 
 工作流标识 `YC Text Condition Switch`　·　菜单 `YCNode/Logic`
 
-```mermaid
-flowchart LR
-    N["Text Condition Switch (YC)"]
-    A["input_text · STRING<br/>preset_text · STRING<br/>case_sensitive · BOOLEAN"] -->|必填| N
-    B["image_a · IMAGE<br/>image_b · IMAGE"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>is_matched · BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Text Condition Switch (YC) · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -181,17 +127,7 @@ flowchart LR
 
 工作流标识 `YC Text Index Switch`　·　菜单 `YCNode/Logic`
 
-```mermaid
-flowchart LR
-    N["Text Index Switch (YC)"]
-    A["index · INT"] -->|必填| N
-    B["text0 · STRING<br/>text1 · STRING<br/>text2 · STRING<br/>text3 · STRING<br/>另有 8 项"] -->|可选| N
-    N -->|输出| Z["text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Text Index Switch (YC) · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -216,17 +152,7 @@ flowchart LR
 
 工作流标识 `YC Universal Gate`　·　菜单 `YCNode/Logic`
 
-```mermaid
-flowchart LR
-    N["Universal Condition Gate (YC)"]
-    A["input_text · STRING<br/>preset_text · STRING<br/>case_sensitive · BOOLEAN<br/>invert · BOOLEAN"] -->|必填| N
-    B["input · *"] -->|可选| N
-    N -->|输出| Z["output · *<br/>is_matched · BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Universal Condition Gate (YC) · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -244,15 +170,7 @@ flowchart LR
 
 工作流标识 `YCMaskBlur`　·　菜单 `YCNode/Mask`
 
-```mermaid
-flowchart LR
-    N["Mask Blur (YC)"]
-    A["mask · MASK<br/>amount · INT<br/>device · COMBO"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask Blur (YC) · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -267,15 +185,7 @@ flowchart LR
 
 工作流标识 `MaskPreviewNode`　·　菜单 `YCNode/Mask`
 
-```mermaid
-flowchart LR
-    N["MaskPreview_YC"]
-    A["mask · MASK"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MaskPreview_YC · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

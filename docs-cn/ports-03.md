@@ -1,4 +1,4 @@
-# ComfyUI-YCNodes · 接线图册
+# YCNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `MaskBatchComposite`　·　菜单 `YCNode/Mask/Batch`
 
-```mermaid
-flowchart LR
-    N["Mask Batch Composite"]
-    A["masks_1 · MASK<br/>masks_2 · MASK"] -->|必填| N
-    N -->|输出| Z["combined_masks · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask Batch Composite · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,15 +35,7 @@ flowchart LR
 
 工作流标识 `MaskBatchCopy`　·　菜单 `YCNode/Mask/Batch`
 
-```mermaid
-flowchart LR
-    N["Mask Batch Copy"]
-    A["masks · MASK"] -->|必填| N
-    N -->|输出| Z["masks_1 · MASK<br/>masks_2 · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask Batch Copy · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -65,15 +49,7 @@ flowchart LR
 
 工作流标识 `MaskFromBatch`　·　菜单 `YCNode/Mask/Batch`
 
-```mermaid
-flowchart LR
-    N["Mask From Batch"]
-    A["masks · MASK<br/>batch_index · INT<br/>length · INT"] -->|必填| N
-    N -->|输出| Z["selected_masks · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask From Batch · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -88,15 +64,7 @@ flowchart LR
 
 工作流标识 `MaskRepeatBatch`　·　菜单 `YCNode/Mask/Batch`
 
-```mermaid
-flowchart LR
-    N["Mask Repeat Batch"]
-    A["masks · MASK<br/>amount · INT"] -->|必填| N
-    N -->|输出| Z["repeated_masks · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask Repeat Batch · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -110,15 +78,7 @@ flowchart LR
 
 工作流标识 `TextKeyword`　·　菜单 `YCNode/Text`
 
-```mermaid
-flowchart LR
-    N["text keyword"]
-    A["text · STRING<br/>keyword · STRING<br/>mode · COMBO<br/>case_sensitive · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["processed_text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![text keyword · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -134,15 +94,7 @@ flowchart LR
 
 工作流标识 `YC_SingleTextNode`　·　菜单 `YCNode/Text`
 
-```mermaid
-flowchart LR
-    N["YC text box"]
-    A["text · STRING"] -->|必填| N
-    N -->|输出| Z["text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![YC text box · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -155,15 +107,7 @@ flowchart LR
 
 工作流标识 `YC_FiveTextCombineNode`　·　菜单 `YCNode/Text`
 
-```mermaid
-flowchart LR
-    N["YC text box combine"]
-    A["text1 · STRING<br/>text2 · STRING<br/>text3 · STRING<br/>text4 · STRING<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["text1_out · STRING<br/>text2_out · STRING<br/>text3_out · STRING<br/>text4_out · STRING<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![YC text box combine · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -186,17 +130,7 @@ flowchart LR
 
 工作流标识 `TextBracketReplace`　·　菜单 `YCNode/Text`
 
-```mermaid
-flowchart LR
-    N["YC Text Bracket Replace"]
-    A["text · STRING<br/>start_char · STRING<br/>end_char · STRING<br/>replace_with · STRING"] -->|必填| N
-    B["use_regex · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![YC Text Bracket Replace · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -213,15 +147,7 @@ flowchart LR
 
 工作流标识 `YCTextImageGenerator`　·　菜单 `YCNode/Text`
 
-```mermaid
-flowchart LR
-    N["YC Text Image Generator"]
-    A["text · STRING<br/>canvas_width · INT<br/>canvas_height · INT<br/>font_size · INT<br/>另有 13 项"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![YC Text Image Generator · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -251,17 +177,7 @@ flowchart LR
 
 工作流标识 `YC_textReplaceNode`　·　菜单 `YCNode/Text`
 
-```mermaid
-flowchart LR
-    N["YC text replace"]
-    A["prompt · STRING"] -->|必填| N
-    B["find1 · STRING<br/>replace1 · STRING<br/>find2 · STRING<br/>replace2 · STRING<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["prompt · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![YC text replace · 接线图](art/node-030.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

@@ -1,4 +1,4 @@
-# ComfyUI-YCNodes · 接线图册
+# YCNodes · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `AdvancedImageSelector`　·　菜单 `YCNode/Image`
 
-```mermaid
-flowchart LR
-    N["AD Image Selector"]
-    A["mode · COMBO<br/>seed · INT<br/>index · INT"] -->|必填| N
-    B["image1 · IMAGE<br/>image2 · IMAGE<br/>image3 · IMAGE<br/>image4 · IMAGE<br/>另有 6 项"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>selected_index · INT<br/>info · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![AD Image Selector · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -58,17 +48,7 @@ flowchart LR
 
 工作流标识 `ImageBatchSelector`　·　菜单 `YCNode/Image`
 
-```mermaid
-flowchart LR
-    N["Image Batch Selector"]
-    A["images · IMAGE<br/>names · STRING"] -->|必填| N
-    B["selected_name · STRING"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Batch Selector · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -83,17 +63,7 @@ flowchart LR
 
 工作流标识 `ImageBlendMaskFitCover`　·　菜单 `YCNode/Image`
 
-```mermaid
-flowchart LR
-    N["Image Blend MaskFit Cover"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>layer_mask · MASK<br/>blend_mode · COMBO<br/>另有 6 项"] -->|必填| N
-    B["layer_alpha_mask · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Blend MaskFit Cover · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -116,17 +86,7 @@ flowchart LR
 
 工作流标识 `ImageBlendResize`　·　菜单 `YCNode/Image`
 
-```mermaid
-flowchart LR
-    N["Image Blend Resize"]
-    A["background_image · IMAGE<br/>layer_image · IMAGE<br/>blend_mode · COMBO<br/>resize_mode · COMBO<br/>另有 6 项"] -->|必填| N
-    B["layer_mask · MASK<br/>fixed_width · INT<br/>fixed_height · INT"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Blend Resize · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -152,17 +112,7 @@ flowchart LR
 
 工作流标识 `YC_Image_Save`　·　菜单 `YCNode/Image`
 
-```mermaid
-flowchart LR
-    N["Image Save YC"]
-    A["images · IMAGE<br/>output_path · STRING<br/>filename_prefix · STRING<br/>filename_delimiter · STRING<br/>另有 5 项"] -->|必填| N
-    B["caption · STRING<br/>caption_file_extension · STRING"] -->|可选| N
-    N -->|输出| Z["images · IMAGE<br/>filenames · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Save YC · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -188,15 +138,7 @@ flowchart LR
 
 工作流标识 `ImageSelector`　·　菜单 `YCNode/Image`
 
-```mermaid
-flowchart LR
-    N["Image Selector"]
-    B["selected_name · STRING<br/>image1 · IMAGE<br/>name1 · STRING<br/>image2 · IMAGE<br/>另有 17 项"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Selector · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -229,15 +171,7 @@ flowchart LR
 
 工作流标识 `ImageUpscaleTiled`　·　菜单 `YCNode/Image`
 
-```mermaid
-flowchart LR
-    N["Image Upscale Tiled"]
-    A["image · IMAGE<br/>model_name · COMBO<br/>rows · INT<br/>cols · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Upscale Tiled · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -254,17 +188,7 @@ flowchart LR
 
 工作流标识 `LoadImagesFromFolder`　·　菜单 `YCNode/Image`
 
-```mermaid
-flowchart LR
-    N["Load Images From Folder YC"]
-    A["path_type · COMBO<br/>mode · COMBO<br/>seed · INT"] -->|必填| N
-    B["image_index · INT<br/>folder_name · COMBO<br/>custom_path · STRING<br/>label · STRING<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>filename · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Images From Folder YC · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -287,15 +211,7 @@ flowchart LR
 
 工作流标识 `YCConstrainImage`　·　菜单 `YCNode/Image`
 
-```mermaid
-flowchart LR
-    N["YC Constrain Image"]
-    A["images · IMAGE<br/>max_width · INT<br/>max_height · INT<br/>min_width · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![YC Constrain Image · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -313,17 +229,7 @@ flowchart LR
 
 工作流标识 `YCImageAccumulator`　·　菜单 `YCNode/Image`
 
-```mermaid
-flowchart LR
-    N["YC Image Accumulator"]
-    A["image · IMAGE<br/>selected_index · INT"] -->|必填| N
-    B["clear_gallery · BOOLEAN<br/>max_images · INT<br/>update_position · INT<br/>batch_start · INT<br/>另有 4 项"] -->|可选| N
-    N -->|输出| Z["images · IMAGE<br/>masks · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![YC Image Accumulator · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
